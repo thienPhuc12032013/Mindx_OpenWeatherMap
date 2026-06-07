@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Weather Dashboard</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+rel="stylesheet"
+href="https://unpkg.com/leaflet/dist/leaflet.css"
+/>
+</head>
+
+<body>
+
+<div class="overlay">
+
+    <div class="search-container">
+
+        <input
+        id="cityInput"
+        type="text"
+        placeholder="Nhập tên thành phố..."
+        >
+
+        <button id="searchBtn">
+            Tìm kiếm
+        </button>
+
+    </div>
+
+    <div class="stats-grid">
+
+        <div class="main-card">
+            <h2 id="cityName">---</h2>
+
+            <div id="temp" class="temp">
+                --°C
+            </div>
+
+            <div id="desc">
+                Chưa có dữ liệu
+            </div>
+        </div>
+
+        <div class="info-card">
+            <span>Cảm giác</span>
+            <h3 id="feelsLike">--</h3>
+        </div>
+
+        <div class="info-card">
+            <span>Độ ẩm</span>
+            <h3 id="humidity">--</h3>
+        </div>
+
+        <div class="info-card">
+            <span>Gió</span>
+            <h3 id="wind">--</h3>
+        </div>
+
+        <div class="info-card">
+            <span>Áp suất</span>
+            <h3 id="pressure">--</h3>
+        </div>
+
+        <div class="info-card">
+            <span>Tầm nhìn</span>
+            <h3 id="visibility">--</h3>
+        </div>
+
+    </div>
+
+    <div id="map"></div>
+
+</div>
+
+<script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+<script src="fetchAPI_OpenWeatherMap.js"></script>
+
+</body>
+</html>
